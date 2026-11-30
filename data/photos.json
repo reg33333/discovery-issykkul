@@ -1,0 +1,65 @@
+{
+  "lake": {
+    "author": "Bgag",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Issyk-Kul,_Kyrgyzstan.jpg",
+    "caption": "Иссык-Куль в районе Чолпон-Аты. Архивная фотография.",
+    "image": "/images/photo-lake.jpg",
+    "change": "Уменьшение размера; кадрирование средствами CSS."
+  },
+  "south": {
+    "author": "Mzximvs VdB from Brussels, belgium",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Issyk-Kul_lake_(15125671732).jpg",
+    "caption": "Пляж Каджи-Сая на южном берегу Иссык-Куля. Архивная иллюстрация, не конкретный объект размещения.",
+    "image": "/images/photo-south.jpg",
+    "change": "Уменьшение размера; кадрирование средствами CSS."
+  },
+  "cholpon": {
+    "author": "Thomas Depenbusch (Depi) from Cologne, Germany",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Issyk-Kul,_Cholpon-Ata,_Kyrgyzstan_(6169500283).jpg",
+    "caption": "Иссык-Куль, Чолпон-Ата. Архивный снимок; не свидетельство текущей погоды.",
+    "image": "/images/photo-cholpon.jpg",
+    "change": "Уменьшение размера; кадрирование средствами CSS."
+  },
+  "museum": {
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Open_air_Museum_Issyk_Kull_at_Cholpon_Ata,_view_from_the_entrance_towards_the_lake,_15m0972.jpg",
+    "caption": "Музей под открытым небом у Чолпон-Аты, вид в сторону озера.",
+    "image": "/images/photo-museum.jpg",
+    "change": "Уменьшение размера; кадрирование средствами CSS."
+  },
+  "karakol": {
+    "author": "Bruno Rijsman",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karakol_-_4_(49358783542).jpg",
+    "caption": "Свято-Троицкий собор в Караколе. Архивная фотография.",
+    "image": "/images/photo-karakol.jpg",
+    "change": "Уменьшение размера; кадрирование средствами CSS."
+  },
+  "barskoon": {
+    "author": "Ondřej Žváček",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Barsko%C3%B6n_Waterfall.jpg",
+    "caption": "Водопад Барскаун. Фотография не подтверждает текущую доступность маршрута.",
+    "image": "/images/photo-barskoon.jpg",
+    "change": "Уменьшение размера; кадрирование средствами CSS."
+  },
+  "road": {
+    "author": "Mzximvs VdB from Brussels, belgium",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Silk_Road_to_Issyk-Kul_(14939388970).jpg",
+    "caption": "Дорога к Иссык-Кулю. Архивная фотография, не сведения о текущем состоянии дороги.",
+    "image": "/images/photo-road.jpg",
+    "change": "Уменьшение размера; кадрирование средствами CSS."
+  }
+}

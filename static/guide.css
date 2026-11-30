@@ -3,3 +3,5 @@
 .preview-note{background:#e7eee7;padding:15px;font:12px/1.7 Verdana,sans-serif}
 
 .story img,.hero img,.reading figure img{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:1.5625}.stories{align-items:start}
+
+.photo-credit{font:11px/1.6 Verdana,sans-serif;color:#52666b}.reading figcaption{font:12px/1.7 Verdana,sans-serif}.story img{aspect-ratio:1.7;object-fit:cover}
