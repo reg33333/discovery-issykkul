@@ -1,0 +1,14 @@
+baseURL = 'https://discovery-issykkul.com/'
+languageCode = 'ru-KG'
+defaultContentLanguage = 'ru'
+title = 'Берег и горы — Иссык-Куль'
+enableRobotsTXT = true
+buildFuture = false
+disableKinds = ['taxonomy', 'term']
+[params]
+description = 'Практические маршруты и спокойный отдых на Иссык-Куле: берега, города и горные долины.'
+[markup.goldmark.renderer]
+unsafe = false
+[sitemap]
+changeFreq = 'monthly'
+priority = 0.5
